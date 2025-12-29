@@ -143,7 +143,7 @@ def deny_response(request_body: dict, tool_name: str, user_groups: list[str]) ->
                     "jsonrpc": "2.0",
                     "id": request_id,
                     "error": {
-                        "code": -32600,
+                        "code": -32000,
                         "message": f"Permission denied: Tool '{tool_name}' is not allowed for groups {user_groups}"
                     }
                 }
